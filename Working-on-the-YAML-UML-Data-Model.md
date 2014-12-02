@@ -13,7 +13,7 @@ Everyone has a local visual paradigm project. The things that are synchronized a
 # Committing Changes
 
 1. Goto File -> Export -> XML: "YamlUMLModel/model"
-2. Check XML_Structure to _Traditional_
+2. Check XML_Structure to _Simple_
 3. Check Every _Diagram_ and every _Model Element_ (Do not check _Export project_!)
 4. Press Export
 5. Execute the split.bat (or split.sh on unix) script
