@@ -12,9 +12,16 @@ In order to use the YAML Transformer in your project as a library or as a comman
 
 # What is supported by the Transformer?
 The YAML Transformer doesn't support every notation as well as not every Tosca YAML Specification.
-TODO: link to YAML specifications, link to XML specifications to know what is provided there
+
+## Specifications
+The specification we're working on: http://docs.oasis-open.org/tosca/TOSCA-Simple-Profile-YAML/v1.0/csd01/TOSCA-Simple-Profile-YAML-v1.0-csd01.pdf
+The "new" specification: http://docs.oasis-open.org/tosca/TOSCA-Simple-Profile-YAML/v1.0/TOSCA-Simple-Profile-YAML-v1.0.pdf
+The XML specification: http://docs.oasis-open.org/tosca/TOSCA/v1.0/os/TOSCA-v1.0-os.pdf
+
+## Supported elements of specification
 TODO: write down our supported types and elements
 
+## Not supported elements
 Currently we don't support the following elements of the YAML Service Template:
 * imports
 * groups
