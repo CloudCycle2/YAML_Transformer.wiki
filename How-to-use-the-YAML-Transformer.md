@@ -3,9 +3,14 @@ This page describes how you can use the YAML Transformer. If you want to know, w
 # General
 You can use the YAML Transformer as a library in your Java project or you can transform YAML documents on your own using a command line. After using the YAML Transformer you still have to inspect the generated XML, because it can be possible that not everything is converted or input values have defaults which can't be read by the TOSCA container.
 
+The yaml file needs to have spaces for indentation as specified by the standard.
+
 # Using it as a command line tool
 If you want to use the YAML Transformer in your command line, invoke the jar and it will start the dialog.
-The path for the yaml file can be given as a relative path from the current working directory (e.g. yaml/helloworld.yaml) or as an absolute path (e.g. /test/helloworld.yaml).
+The path for the yaml file can be given as a relative path from the current working directory (e.g. yaml/helloworld.yaml) or as an absolute path (e.g. /test/helloworld.yaml).  
+If the parsing was successful you'll get the generated XML right away and you can specify a file name if you want to save it, followed by the XSD for it.
+
+After that it can generate a csar file containing the XML and XSD.
 
 # Using it as a library
 In order to use it as a library in your project, you can use the POM.xml identifiers and include `<groupId>org.opentosca</groupId> <artifactId>org.opentosca.yamlconverter.yamlmodel</artifactId> <version>0.1</version>` and `<groupId>org.opentosca</groupId> <artifactId>org.opentosca.yamlconverter.main</artifactId> <version>0.1</version>` as dependencies into your project. Attention: It may be possible that the Tosca models are not in your or any public repository. Then you need to install it into your local repository.  
