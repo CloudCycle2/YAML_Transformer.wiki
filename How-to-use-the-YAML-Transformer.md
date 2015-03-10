@@ -16,7 +16,7 @@ In order to use it as a library in your project, you can use the POM.xml identif
   <version>0.0.1-SNAPSHOT</version>` are the projects you need.
 
 ## Use the main interface
-If you have included everything, you can use the interface `IToscaYamlParser` which provides methods to parse a YAML string, return XML, XSD and set input parameters. This is the main and only interface you have to use! But you must be careful in the method call order which requires a specific logic:
+If you have included everything, you can use the interface `IToscaYamlParser` (implementation: `Parser`) which provides methods to parse a YAML string, return XML, XSD and set input parameters. This is the main and only interface you have to use! But you must be careful in the method call order which requires a specific logic:
 
 ### Method call order  
 1. Call `parse(String)` by handing over your YAML document. Be careful: If your YAML document is stored in a file, you have to read it by yourself and store the content in a string. This method only accepts YAML as a string!  
