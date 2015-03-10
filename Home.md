@@ -1,1 +1,20 @@
 Welcome to the YAML_Transformer wiki!
+
+# What is the YAML Transformer?
+In general YAML Transformer is a library to convert YAML to XML in the area of Tosca and Cloud Computing. Until now [OpenTOSCA](http://www.iaas.uni-stuttgart.de/OpenTOSCA/) is only able to read infrastructure data written in XML. With the YAML Transformer we are now able to provide instantiation data as YAML. Of course this will then be converted to XML so that the original container can read and process it.
+
+The YAML Transformer can be included as a library or as a command line tool, e.g. for testing purposes. For a library purpose please take a look at the provided [pom.xml](https://github.com/CloudCycle2/YAML_Transformer/blob/master/pom.xml) to get the POM identifiers.
+
+
+# How to use the YAML Trasformer?
+In order to use the YAML Transformer in your project as a library or as a command line tool, we've provided another page: Click here.
+
+
+# What is supported by the Transformer?
+The YAML Transformer doesn't support every notation as well as not every Tosca YAML Specification.
+TODO: link to YAML specifications, link to XML specifications to know what is provided there
+TODO: write down our supported types and elements
+
+Currently we don't support the following elements of the YAML Service Template:
+* imports
+* groups
