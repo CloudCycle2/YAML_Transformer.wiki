@@ -7,7 +7,7 @@ The yaml file needs to have spaces for indentation as specified by the standard.
 
 # Using it as a command line tool
 If you want to use the YAML Transformer in your command line, invoke the jar and it will start the dialog.
-The path for the yaml file can be given as a relative path from the current working directory (e.g. yaml/helloworld.yaml) or as an absolute path (e.g. /test/helloworld.yaml).  
+The path for the yaml file can be given as a relative path from the current working directory (e.g. yaml/helloworld.yaml (*nix) or yaml\helloworld.yaml (Windows)) or as an absolute path (e.g. /tmp/helloworld.yaml (*nix) or C:\helloworld.yaml (Winfows)).  
 If the parsing was successful you'll get the generated XML right away and you can specify a file name if you want to save it, followed by the XSD for it.
 
 After that it can generate a csar file containing the XML and XSD.
