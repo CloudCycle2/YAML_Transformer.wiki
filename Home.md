@@ -7,7 +7,7 @@ The YAML Transformer can be included as a library or as a command line tool, e.g
 
 
 # How to use the YAML Trasformer?
-In order to use the YAML Transformer in your project as a library or as a command line tool, we've provided another page: Click here.
+In order to use the YAML Transformer in your project as a library or as a command line tool, we've provided another page: [Click here](https://github.com/CloudCycle2/YAML_Transformer/wiki/How-to-use-the-YAML-Transformer).
 
 
 # What is supported by the Transformer?
