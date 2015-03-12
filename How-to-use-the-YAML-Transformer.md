@@ -6,7 +6,7 @@ You can use the YAML Transformer as a library in your Java project or you can tr
 The yaml file needs to have spaces for indentation as specified by the standard.
 
 # Using it as a command line tool
-If you want to use the YAML Transformer in your command line, invoke the jar and it will start the dialog.
+If you want to use the YAML Transformer in your command line, invoke the jar ([How to create a runnable jar file])(https://github.com/CloudCycle2/YAML_Transformer/wiki/How-to-create-a-runnable-.jar-in-Eclipse) and it will start the dialog.
 The path for the yaml file can be given as a relative path from the current working directory (e.g. yaml/helloworld.yaml (\*nix) or yaml\helloworld.yaml (Windows)) or as an absolute path (e.g. /tmp/helloworld.yaml (\*nix) or C:\helloworld.yaml (Winfows)).  
 If the parsing was successful you'll get the generated XML right away and you can specify a file name if you want to save it, followed by the XSD for it.
 
