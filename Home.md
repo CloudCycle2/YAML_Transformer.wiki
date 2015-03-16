@@ -6,7 +6,7 @@ In general YAML Transformer is a library to convert YAML to XML in the area of T
 The YAML Transformer can be included as a library or as a command line tool, e.g. for testing purposes. For a library purpose please take a look at the provided [pom.xml](https://github.com/CloudCycle2/YAML_Transformer/blob/master/pom.xml) to get the POM identifiers.
 
 
-# How to use the YAML Trasformer?
+# How to use the YAML Transformer?
 In order to use the YAML Transformer in your project as a library or as a command line tool, we've provided another page: [Click here](https://github.com/CloudCycle2/YAML_Transformer/wiki/How-to-use-the-YAML-Transformer).
 
 
