@@ -12,10 +12,10 @@ This page explains how to build the executable jar file from source code using m
 
 ### 1. Step
 The first step is to make sure you have the following two artifacts installed:
-- org.opentosca.model.staticresources
-- org.opentosca.model.tosca
+1. org.opentosca.model.staticresources
+2. org.opentosca.model.tosca
 
-This can be done by going into each subdirectory and executing `mvn install`.
+This can be done by going into each subdirectory and executing `mvn install`. You need to install these artifacts in this specific order, as _org.opentosca.model.staticresources_ is needed by _org.opentosca.model.tosca_
 
 ### 2. Step
 
