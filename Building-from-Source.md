@@ -37,4 +37,4 @@ _Note: The yaml converter does not have a gui. Everything needs to be done withi
 
 # Troubleshooting
 
-If there are failing tests, append -DskipTests to the maven command. E.g. `mvn install -DskipTests`
+If there are failing tests, append `-DskipTests` to the maven command. E.g. `mvn install -DskipTests`
