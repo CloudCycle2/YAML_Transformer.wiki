@@ -1,0 +1,65 @@
+This page describes the limitations of the  "YAML Transformer".
+If you want to know, what is meant with "YAML Transformer", [click here](https://github.com/CloudCycle2/YAML_Transformer/wiki).
+
+# General
+For the remainder of the page the following abbreviations are used:  
+"transformer" for the here described "YAML Transformer".  
+"yaml spec" for the TOSCA-Simple-Profile-YAML-v1.0-csd02 (2014-12-11).
+
+Dots are used in the yaml examples instead of the leading spaces.
+
+# Not supported elements
+## Automatic detection of JSON Strings
+In the CSAR_Template.yml there is a NodeTemplate where we have a property where you can add credentials (in the original XML document they are written as a JSON string). 
+If you want to use something like a JSON string, you need to put the whole string into double quotes, e.g. "{key:value}".
+If you need to set a string within that string, you have to use single quotes, e.g. you need to write "{key:'my-string'}"
+
+This is important, because braces are interpreted as a (Hash-)Map by the transformer. 
+The double quotes mask the braces.
+
+
+## Requirements
+Requirements are currently not supported as the definition in the yaml spec stands in conflict with the yaml standard.
+It is possible to use a capability instead.
+
+## Interfaces
+If interfaces are used, we can't support the implementation name (or any other property) given in YAML, because the Tosca classes don't support this.
+Example:  
+node_type:  
+..interfaces:  
+....InterfaceA:  
+......operationX:  
+........implementation: something
+
+Here, the implementation "something" is lost at the moment.
+
+
+
+# Supported elements
+## ImplementationArtefact
+Only ImplementationArtifacts are supported in YAML -> all artifacts in NodeTypes are converted to ArtifactTemplates 
+which are used by a corresponding ImplementationArtifact of a NodeTypeImplementation.
+
+## Capability
+CapabilityTypes are supported like this:  
+node_templates:  
+..nodeTemplateFoo:  
+....capabilities:  
+......capability_name:  
+........type: capabilityTypeName
+
+capability_types:  
+..capabilityTypeName:  
+....derived_from: XY  
+....[etc.]
+
+## Relationship
+Relationship types are supported now, but only with an interface.
+Example:  
+relationship_types:  
+..typeA:  
+....derived_from: typeRoot  
+....description: DESCRIPTION  
+....interfaces:  
+......[...]  
+....valid_targets: [CapabilityXY]  
