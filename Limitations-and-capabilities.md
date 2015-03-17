@@ -36,7 +36,7 @@ Here, the implementation "something" is lost at the moment.
 
 
 # Supported elements
-## ImplementationArtefact
+## ImplementationArtifact
 Only ImplementationArtifacts are supported in YAML -> all artifacts in NodeTypes are converted to ArtifactTemplates 
 which are used by a corresponding ImplementationArtifact of a NodeTypeImplementation.
 
