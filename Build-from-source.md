@@ -34,3 +34,7 @@ Just execute
 `java -jar org.opentosca.yamlconverter.main-X.Y-jar-with-dependencies.jar`
 
 _Note: The yaml converter does not have a gui. Everything needs to be done within the console ui._
+
+# Troubleshooting
+
+If there are failing tests, append -DskipTests to the maven command. E.g. `mvn install -DskipTests`
