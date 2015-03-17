@@ -21,7 +21,7 @@ This can be done by going into each subdirectory and executing `mvn install`. Yo
 
 Now that everything is prepared all you need to do is to execute `mvn install` in the main directory for the parent pom. 
 
-Two artifacts are going to be generated:
+Two artifacts are going to be generated in `/org.opentosca.yamlconverter.main/target`:
 - org.opentosca.yamlconverter.main-X.Y.jar
 - org.opentosca.yamlconverter.main-X.Y-jar-with-dependencies.jar
 
