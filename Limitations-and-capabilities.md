@@ -9,13 +9,13 @@ For the remainder of the page the following abbreviations are used:
 Dots are used in the yaml examples instead of the leading spaces.
 
 # Limitations on Strings
-If you want to use a String containing a ":" (e.g. a JSON string), you need to put the whole string into double quotes, e.g. "{key:value}".
+If you want to use a String containing a ":" or "{" (e.g. for a JSON string), you need to put the whole string into double quotes, e.g. "{key:value}".
 If you need to set a string within that string, you have to use single quotes, e.g. you need to write "{key:'my-string'}"
 
 This is important, because braces are interpreted as a (Hash-)Map by the transformer. 
 The double quotes mask the braces.
 
-File extensions in artifact types should be set within brackets (e.g.: "[war]")
+File extensions in artifact types should be set within brackets (e.g.: "[war]" but without the double quotes)
 
 # Not supported elements
 
