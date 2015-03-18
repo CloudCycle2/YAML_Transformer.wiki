@@ -4,7 +4,7 @@ If you want to know, what is meant with "YAML Transformer", [click here](https:/
 # General
 For the remainder of the page the following abbreviations are used:  
 "transformer" for the here described "YAML Transformer".  
-"yaml spec" for the TOSCA-Simple-Profile-YAML-v1.0-csd02 (2014-12-11).
+"yaml spec" for the used specification [(click here for more information)](https://github.com/CloudCycle2/YAML_Transformer/wiki#specifications).
 
 Dots are used in the yaml examples instead of the leading spaces.
 
