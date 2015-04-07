@@ -2,8 +2,13 @@ The YAML Transformer still has some problems when converting YAML documents to X
 
 # Errors
 Errors may be thrown by two components: either YamlBeans or our own converter. 
-## Array expected in YAML
+## YamlBeans errors
 
-## Error line isn't correct
+### Error line isn't correct
+YamlBeans often shows the error line in the exception message, but our experience shows that sometimes the error line is not correct. Example: YamlBeans says the error is in line 160, but it's actually in 161. That means you need to check the 2 lines above/below the error line, too.
 
-## TODO ...
+### Array expected in YAML
+`Expected data for a [Ljava.lang.String; field but found:` -> This error indicates that you used another data type instead of an array. This can occur by specifying the `file_ext` property of an artifact type. E.g. `file_ext: [war]` is correct.
+
+## Our converter errors
+TODO ...
