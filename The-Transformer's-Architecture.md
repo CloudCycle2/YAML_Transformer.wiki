@@ -14,5 +14,11 @@ There are other directories which contains minor important files or directories.
 * **YamlToXmlExamples**: Old converting examples; will be deleted soon
 
 ## Dependencies
+The YAML Transformer (**main** and **yamlmodel** modules) relies on the following important dependencies:
+* `org.opentosca.model.tosca`: For Tosca XML classes to read/write (marshall/unmarshall) XML 
+* `com.esotericsoftware.yamlbeans`: A reader to read YAML documents in Java
+* `com.sun.xml.bind`: `jaxb-core` and `jaxb-impl` to marshall/unmarshall XML
+
+There are some minor dependencies (take a look at the POM's), but these are the major ones.
 
 ## Workflow
