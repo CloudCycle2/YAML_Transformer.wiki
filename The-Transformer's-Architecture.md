@@ -22,3 +22,9 @@ The YAML Transformer (**main** and **yamlmodel** modules) relies on the followin
 There are some minor dependencies (take a look at the POM's), but these are the major ones.
 
 ## Workflow
+The workflow is very simple:
+1. Read YAML document and put the content into one `ServiceTemplate` object.
+2. Convert the `ServiceTemplate` object to Tosca XML objects (main class: `Definition`) by using the classes provided in the package `switchmapper`.
+3. Generate XML document by using the Tosca XML objects.
+
+Each step contains further steps, but this is out of scope.
