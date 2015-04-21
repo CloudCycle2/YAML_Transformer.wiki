@@ -4,9 +4,15 @@ If you want to know, what is meant with "YAML Transformer", [click here](https:/
 # General
 For the remainder of the page the following abbreviations are used:  
 "transformer" for the here described "YAML Transformer".  
-"yaml spec" for the used specification [(click here for more information)](https://github.com/CloudCycle2/YAML_Transformer/wiki#specifications).
+"yaml spec" for the used specification.
 
 Dots are used in the yaml examples instead of the leading spaces.
+
+## Specifications
+The YAML Transformer is based on the TOSCA Simple Profile in YAML Version 1.0, Committee Specification Draft 01, 27 March 2014  
+http://docs.oasis-open.org/tosca/TOSCA-Simple-Profile-YAML/v1.0/csd01/TOSCA-Simple-Profile-YAML-v1.0-csd01.pdf  
+The "new" specification: http://docs.oasis-open.org/tosca/TOSCA-Simple-Profile-YAML/v1.0/TOSCA-Simple-Profile-YAML-v1.0.pdf  
+The XML specification: http://docs.oasis-open.org/tosca/TOSCA/v1.0/os/TOSCA-v1.0-os.pdf
 
 # Limitations on Strings
 If you want to use a String containing a ":" or "{" (e.g. for a JSON string), you need to put the whole string into double quotes, e.g. "{key:value}".
@@ -19,11 +25,13 @@ File extensions in artifact types should be set within brackets (e.g.: "[war]" b
 
 # Not supported elements
 
+Currently we don't support the following elements of the YAML Service Template:
+* imports
+* groups
+* DeploymentArtifact
+
 ## Node template 
 NodeTemplates in YAML can have interfaces and artifacts, however those properties are currently not supported and ignored.
-
-## DeploymentArtifact
-Currently not supported.
 
 ## Requirements
 Requirements are currently not supported as the definition in the yaml spec stands in conflict with the yaml standard.
@@ -70,4 +78,3 @@ relationship_types:
 ....interfaces:  
 ......[...]  
 ....valid_targets: [CapabilityXY]  
-
