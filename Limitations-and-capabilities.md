@@ -69,7 +69,7 @@ capability_types:
 ....[etc.]
 
 ## Relationship
-Relationship types are supported now, but only with an interface.
+Relationship types are supported, but only with an interface.
 Example:  
 relationship_types:  
 ..typeA:  
