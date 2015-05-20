@@ -33,4 +33,4 @@ If you have included everything, you can use the interface `IToscaYamlParser` (i
 3. Optional: Call `setInputValues(Map<String, String>)` to set your input values of your YAML document. If you want to use the defaults or don't want to set anything, the YAML Transformer will set a default value, but it's possible that this doesn't match any constraints.  
 4. Call `getXML()` to get your XML as a string.  
 5. Optional: Call `getXSD()` to get your XSD for the corresponding XML output.  
-
+6. Optional: Call makeCsar(pathname) to create a csar at the denoted filename
