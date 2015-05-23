@@ -1,6 +1,8 @@
 This page describes the limitations of the  "YAML Transformer".
 If you want to know, what is meant with "YAML Transformer", [click here](https://github.com/CloudCycle2/YAML_Transformer/wiki).
 
+A full documentation is provided at [/documentation](https://github.com/CloudCycle2/YAML_Transformer/tree/master/Documentation).
+
 # General
 For the remainder of the page the following abbreviations are used:  
 "transformer" for the here described "YAML Transformer".  
