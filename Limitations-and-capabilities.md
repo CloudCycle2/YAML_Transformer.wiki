@@ -71,12 +71,10 @@ capability_types:
 ....[etc.]
 
 ## Relationship
-Relationship types are supported, but only with an interface.
+Relationship types are supported.
 Example:  
 relationship_types:  
 ..typeA:  
 ....derived_from: typeRoot  
 ....description: DESCRIPTION  
-....interfaces:  
-......[...]  
 ....valid_targets: [CapabilityXY]  
