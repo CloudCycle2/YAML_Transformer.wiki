@@ -11,4 +11,4 @@ YamlBeans often shows the error line in the exception message, but our experienc
 `Expected data for a [Ljava.lang.String; field but found:` -> This error indicates that you used another data type instead of an array. This can occur by specifying the `file_ext` property of an artifact type. E.g. `file_ext: [war]` is correct.
 
 ## Our converter errors
-TODO ...
+We don't throw any specific exception which are complicated to handle. Our console may throw an exception that it can't find the file to convert, but nothing really complicated.
